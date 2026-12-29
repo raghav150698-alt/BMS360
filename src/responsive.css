@@ -1,0 +1,52 @@
+@media(max-width:1200px){
+
+
+ .people,.floor {grid-template-columns:repeat(auto-fit,minmax(155px,1fr))}
+ .stats {gap:10px}
+ .stats>div {padding:14px;gap:9px}
+ .stats strong {font-size:20px}
+ .stats .tile {width:32px;height:32px}
+ .lane {padding:10px}
+}
+@media(max-width:920px){
+ .jump,.dots {display:none}
+ .stats {grid-template-columns:repeat(2,minmax(0,1fr))}
+ .columns {gap:10px}
+ .lane article {padding:12px}
+}
+@media(max-width:760px){
+ .split {grid-template-columns:1fr}
+ .stats,.people,.floor {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .people article,.floor article {padding:12px}
+ .stats>div {align-items:start;flex-direction:column;padding:12px}
+ .stats strong {font-size:19px}
+ .stats small {font-size:11px}
+ header {height:60px}
+ .servicebar,.menu-intro {padding:14px}
+ .servicebar button {width:100%}
+ .servicebar .flex>span {display:none}
+ .menu-intro h2 {font-size:16px}
+ .menu-intro button {font-size:12px}
+ .dishes {gap:10px}
+ .dishes article {padding:9px}
+ #basket {max-height:none;scroll-margin-top:15px}
+ .lane {padding:14px}
+ .tabs,.segments {max-width:100%;flex-wrap:nowrap;overflow-x:auto}
+ .tabs button,.segments button {white-space:nowrap}
+ .toolbar {align-items:start;flex-direction:column}
+ .toolbox,.toolbox label {width:100%}
+ .toolbox label {flex-wrap:nowrap}
+ .servicebar small {font-size:11px}
+ .jump {display:none}
+ .pair {gap:6px}
+ dialog {padding:16px}
+ .timeline div {font-size:10px}
+}
+@media print {dialog {max-height:none;overflow:visible}}
+
+@media(max-height:790px) {
+  nav {padding-top:6px;padding-bottom:6px}
+  nav small,nav small:first-child {padding-top:9px;padding-bottom:5px}
+  nav button {padding-block:5px}
+  .bottom .profile {padding-block:6px}
+}
